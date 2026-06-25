@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: feedback-ai
+
+logging:
+  level:
+    root: WARN

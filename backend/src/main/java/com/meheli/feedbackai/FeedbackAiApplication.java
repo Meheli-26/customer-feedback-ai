@@ -1,4 +1,4 @@
-package com.meheli.feedback_ai;
+package com.meheli.feedbackai;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

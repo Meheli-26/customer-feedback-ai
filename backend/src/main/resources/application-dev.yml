@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: feedback-ai
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/customer_feedback_ai
+
+logging:
+  level:
+    com.meheli.feedbackai: DEBUG
