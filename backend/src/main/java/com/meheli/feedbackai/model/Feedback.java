@@ -27,4 +27,9 @@ public class Feedback {
     private Instant createdAt;
 
     private Instant updatedAt;
+
+    private Boolean isDeleted;
+
+    private Instant deletedAt;
+    
 }
